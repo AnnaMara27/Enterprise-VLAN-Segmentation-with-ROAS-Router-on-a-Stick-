@@ -1,0 +1,21 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor / IDE
+.vscode/
+
+# Logs & temp
+*.log
+*.tmp
+*.swp
+*~
+
+# Packet Tracer autosaves
+*.pkt.bak
+
+# Mac hidden files
+._*
+
+# Misc
+*.bak
